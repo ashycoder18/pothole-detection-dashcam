@@ -12,7 +12,7 @@ Python, OpenCV, NumPy (optional: Ultralytics YOLO)
 1. `git clone https://github.com/ashycoder18/pothole-detection-dashcam.git`
 2. `cd pothole-detection-dashcam`
 3. `pip install -r requirements.txt`
-4. Run on an image: `python main.py --input sample/road.jpg`
+4. Run on an image: `python main.py --input road.jpg`
 5. Run on a video: `python main.py --input path/to/video.mp4`
 6. Run with a YOLO model: `python main.py --input path/to/video.mp4 --weights best.pt`
 
