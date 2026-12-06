@@ -3,13 +3,13 @@
 Detects potholes in dashcam images and video using Python and OpenCV. An optional YOLO model can be used for better accuracy.
 
 ## Demo
-![Demo](images/demo.png)
+![Demo](demo.png)
 
 ## Tech Stack
 Python, OpenCV, NumPy (optional: Ultralytics YOLO)
 
 ## Setup
-1. `git clone https://github.com/your-username/pothole-detection-dashcam.git`
+1. `git clone https://github.com/ashycoder18/pothole-detection-dashcam.git`
 2. `cd pothole-detection-dashcam`
 3. `pip install -r requirements.txt`
 4. Run on an image: `python main.py --input sample/road.jpg`
@@ -30,4 +30,4 @@ Results are saved in the `output/` folder.
 - Log GPS location of detected potholes
 
 ## Author
-Your Name, B.Tech CSE, Kalam Institute of Technology, Berhampur
+Ashoka Sethi, B.Tech CSE, Kalam Institute of Technology, Berhampur
