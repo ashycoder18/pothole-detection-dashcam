@@ -1,0 +1,4 @@
+opencv-python
+numpy
+# Optional, only needed with --weights (YOLO model):
+# ultralytics
